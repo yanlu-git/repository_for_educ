@@ -1,2 +1,1 @@
-# repository_for_educ
-education
+Наш первый комит 0_о
